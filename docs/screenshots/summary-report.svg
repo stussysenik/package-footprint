@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1302" height="540" viewBox="0 0 1302 540" role="img" aria-label="package-footprint summary report">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#020617" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="1302" height="540" fill="#e5e7eb"/>
+  <rect x="18" y="18" width="1266" height="504" rx="18" fill="url(#bg)" filter="url(#shadow)"/>
+  <rect x="18" y="18" width="1266" height="34" rx="18" fill="url(#chrome)"/>
+  <rect x="32" y="30" width="12" height="12" rx="6" fill="#ef4444"/>
+  <rect x="50" y="30" width="12" height="12" rx="6" fill="#f59e0b"/>
+  <rect x="68" y="30" width="12" height="12" rx="6" fill="#10b981"/>
+  <text x="651" y="40" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="14">package-footprint summary report</text>
+  <text xml:space="preserve" fill="#d1fae5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17">
+    <tspan x="30" y="64">PACKAGE FOOTPRINT SNAPSHOT</tspan><tspan x="30" y="87">generated: 2026-03-12 13:26:59 CET</tspan><tspan x="30" y="110">host:      senik’s MacBook Air</tspan><tspan x="30" y="133">os:        macOS 26.3 (arm64)</tspan><tspan x="30" y="156">managers:  7</tspan><tspan x="30" y="179">packages:  476</tspan><tspan x="30" y="202">installed: 9.19 GB</tspan><tspan x="30" y="225">cache:     1.40 GB</tspan><tspan x="30" y="248"></tspan><tspan x="30" y="271">MANAGER SUMMARY</tspan><tspan x="30" y="294">manager       items  installed  cache     install roots                                  cache roots</tspan><tspan x="30" y="317">Homebrew        179  5.49 GB    55.3 MB   /opt/homebrew/Cellar | /opt/homebrew/Caskroom  /Users/senik/Library/Caches/Homebrew</tspan><tspan x="30" y="340">uv tools          1  1.98 GB    646.3 MB  /Users/senik/.local/share/uv/tools             /Users/senik/.cache/uv</tspan><tspan x="30" y="363">Bun global        2  780.7 MB   0 B       /Users/senik/.bun/install/global/node_modules  none</tspan><tspan x="30" y="386">npm global        6  688.3 MB   459.0 MB  /opt/homebrew/lib/node_modules                 /Users/senik/.npm</tspan><tspan x="30" y="409">Ruby gems       284  275.7 MB   75.1 MB   /opt/homebrew/lib/ruby/gems/4.0.0/gems         /opt/homebrew/lib/ruby/gems/4.0.0/cache</tspan><tspan x="30" y="432">Cargo             1  16.4 MB    142.2 MB  /Users/senik/.cargo/bin                        /Users/senik/.cargo/registry | /Users/senik...</tspan><tspan x="30" y="455">Python (pip)      3  2.32 MB    50.7 MB   /opt/homebrew/lib/python3.14/site-packages     /Users/senik/Library/Caches/pip</tspan>
+  </text>
+</svg>
